@@ -6,6 +6,19 @@ A Python tool that costs, sources and risk-checks the multi-level Bill of Materi
 
 ![Dashboard overview](docs/screenshots/01_overview.png)
 
+
+## Objectives
+
+- Cost a multi-level EV converter BOM per unit and per build against a target cost.
+- Choose the best approved source for every part on landed cost, not list price.
+- Find supply risks early: single-source, long-lead, end-of-life and low-stock parts, with alternates.
+- Tell the buyer when each part must be ordered and which parts will be short for a build.
+- Keep BOM revisions and sourcing runs traceable.
+
+## Technology stack
+
+Python 3.11+, pandas, openpyxl (Excel export with formulas), SQLite (revisions and run history), Streamlit + Plotly (dashboard), pytest
+
 ## What it does
 
 | Area | Feature |
@@ -107,11 +120,22 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). In short: `load → validate
 
 Replace the CSVs in `data/` with the same columns (see `data/README.md`), or add `bom_rev_C.csv` and pick it in the dashboard. To use live prices, export distributor data (for example with EEZ BOM Checker or the distributors' BOM tools) into `supplier_quotes.csv`.
 
-## Limitations
+## Data limitations and assumptions
 
-- Prices are in INR only; no exchange-rate conversion.
-- Supplier data is read from CSV; there is no live API connection.
-- Duty and freight are flat percentages per supplier, not HS-code based.
+- All prices, stock, MOQs, lead times, custom-part vendors, AVL decisions, inventory and POs are simulated; part numbers are real catalogue parts and should be checked before any real purchase.
+- Prices are in INR; there is no currency conversion.
+- Landed cost uses flat freight and duty percentages per supplier, not HS-code duty tables.
+- Supplier data is read from CSV; there is no live distributor API connection.
+- A fixed 'as of' date (20 Dec 2026) in settings.json makes results reproducible; set it to null to use today's date.
+
+## Project Timeline
+
+| Milestone | Date |
+|---|---|
+| Project milestone | 12 March 2025 |
+| Implementation committed to this repository | 20 December 2026 |
+
+The project milestone date (12 March 2025) is the documented milestone for this project. The code in this repository was written and committed on 20 December 2026; the git history shows the real commit dates. See [`docs/DEVELOPMENT_HISTORY.md`](docs/DEVELOPMENT_HISTORY.md).
 
 ## Attribution and history
 
