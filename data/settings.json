@@ -1,0 +1,10 @@
+{
+  "build_name": "Prototype build P1",
+  "build_qty": 20,
+  "need_date": "2027-02-15",
+  "target_unit_cost_inr": 25000,
+  "long_lead_weeks": 12,
+  "low_stock_multiple": 3.0,
+  "receiving_buffer_days": 7,
+  "today": "2026-12-20"
+}

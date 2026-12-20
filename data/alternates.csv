@@ -1,0 +1,12 @@
+mpn,alternate_mpn,alternate_manufacturer,status,note
+IPW65R048CFDA,STW56N65DM2AG,STMicroelectronics,Candidate,Similar Rds(on); needs gate-drive and thermal validation
+UCC21520QDWRQ1,ADUM4221WARIZ,Analog Devices,Candidate,Pin-compatible family check needed; AEC-Q100 variant
+UCC21520QDWRQ1,SI8273AB-AS1,Skyworks,Candidate,Different pinout; PCB change required
+STTH8R06D,STTH8R06FP,STMicroelectronics,Approved,Insulated package version; same die
+TCMT1107,TCMT1108,Vishay,Approved,Higher CTR bin; feedback loop re-check done
+GRM188R71H104KA93D,CL10B104KB8NNNC,Samsung Electro-Mechanics,Approved,Drop-in 0603 X7R 50 V
+GRM21BR61E106KA73L,CL21A106KAYNNNE,Samsung Electro-Mechanics,Approved,Drop-in 0805 X5R 25 V
+EEU-FR1E102,UHE1E102MPD,Nichicon,Approved,Equivalent ripple rating
+B32776G4406K000,C4AQSBW5400A3NJ,KEMET,Candidate,Different footprint; mechanical check
+TCAN1042HGVDRQ1,TJA1044GT/3,NXP,Approved,Pin-compatible CAN FD transceiver
+XFMR-PSFB-2K5-R1,XFMR-PSFB-2K5-ALT,Second magnetics vendor,Candidate,Sample build planned; insulation test pending

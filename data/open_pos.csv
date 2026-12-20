@@ -1,0 +1,4 @@
+po_number,mpn,supplier,qty,expected_date
+PO-26-1101,STM32G474RET6,DigiKey,20,2027-01-10
+PO-26-1102,XFMR-PSFB-2K5-R1,Magnetics vendor (custom),10,2027-02-20
+PO-26-1103,IPW65R048CFDA,Mouser,40,2027-01-15

@@ -1,0 +1,78 @@
+item_id,level,parent_id,mpn,manufacturer,description,category,spec,ref_des,qty_per_parent,uom,lifecycle
+A0,0,,EV-DCDC-2K5,In-house,EV auxiliary DC-DC converter 2.5 kW,Assembly,"250-450 V in, 13.5 V / 185 A out",,1,pcs,Active
+A1,1,A0,PCBA-PWR-01,In-house,Power stage PCBA,Assembly,Phase-shifted full bridge + synchronous rectifier,,1,pcs,Active
+A2,1,A0,PCBA-CTL-01,In-house,Control and communication PCBA,Assembly,"MCU control, sensing, CAN",,1,pcs,Active
+A3,1,A0,MAG-SET-01,In-house,Magnetics set,Assembly,"Main transformer, inductors, chokes",,1,set,Active
+A4,1,A0,HAR-01,In-house,HV/LV wire harness,Assembly,"HV input, LV output, signal",,1,set,Active
+A5,1,A0,MECH-01,In-house,Mechanical kit,Assembly,"Housing, cover, hardware",,1,set,Active
+P001,2,A1,IPW65R048CFDA,Infineon,MOSFET N-ch 650 V 63 A CoolMOS CFDA,MOSFET,"650 V, 48 mOhm, TO-247, AEC-Q101",Q1-Q4,4,pcs,Active
+P002,2,A1,IPB017N10N5,Infineon,MOSFET N-ch 100 V 180 A OptiMOS 5,MOSFET,"100 V, 1.7 mOhm, D2PAK",Q5-Q12,8,pcs,Active
+P003,2,A1,UCC21520QDWRQ1,Texas Instruments,Isolated dual-channel gate driver,Gate Driver,"4 A/6 A, 5.7 kVrms, SOIC-16, AEC-Q100",U1-U2,2,pcs,Active
+P004,2,A1,UCC27524AQDRQ1,Texas Instruments,Dual low-side gate driver,Gate Driver,"5 A, SOIC-8, AEC-Q100",U3-U4,2,pcs,Active
+P005,2,A1,STTH8R06D,STMicroelectronics,Ultrafast rectifier diode,Diode,"600 V, 8 A, TO-220AC",D1-D4,4,pcs,NRND
+P006,2,A1,BAT54SLT1G,onsemi,Dual Schottky diode series,Diode,"30 V, 200 mA, SOT-23",D5-D6,2,pcs,Active
+P007,2,A1,ES1J-E3/61T,Vishay,Fast recovery diode (bootstrap),Diode,"600 V, 1 A, SMA",D7-D10,4,pcs,Active
+P008,2,A1,SMCJ440CA,Littelfuse,TVS diode bidirectional HV input,TVS,"440 V standoff, 1500 W, SMC",TVS1,1,pcs,Active
+P009,2,A1,SMBJ18A,Littelfuse,TVS diode LV output,TVS,"18 V standoff, 600 W, SMB",TVS2,1,pcs,Active
+P010,2,A1,B32776G4406K000,TDK,Film capacitor DC-link,Capacitor,"40 uF, 450 VDC, polypropylene",C1-C4,4,pcs,Active
+P011,2,A1,C3216X7R2J103K160AA,TDK,MLCC snubber,Capacitor,"10 nF, 630 V, X7R, 1206",C5-C10,6,pcs,Active
+P012,2,A1,EEU-FR1E102,Panasonic,Aluminium electrolytic output capacitor,Capacitor,"1000 uF, 25 V, low ESR, radial",C11-C18,8,pcs,Active
+P013,2,A1,GRM188R71H104KA93D,Murata,MLCC decoupling,Capacitor,"100 nF, 50 V, X7R, 0603",C19-C30,12,pcs,Active
+P014,2,A1,GRM21BR61E106KA73L,Murata,MLCC bulk,Capacitor,"10 uF, 25 V, X5R, 0805",C31-C36,6,pcs,Active
+P015,2,A1,GRM31CR72A105KA01L,Murata,MLCC bootstrap,Capacitor,"1 uF, 100 V, X7R, 1206",C37-C40,4,pcs,Active
+P016,2,A1,RC0603FR-0710RL,Yageo,Gate resistor,Resistor,"10 Ohm, 1 %, 0603",R1-R8,8,pcs,Active
+P017,2,A1,RC0603FR-0710KL,Yageo,Gate pull-down resistor,Resistor,"10 kOhm, 1 %, 0603",R9-R16,8,pcs,Active
+P018,2,A1,WSLP2512R0010FEA,Vishay,Current sense shunt,Resistor,"1 mOhm, 1 %, 3 W, 2512",R17-R18,2,pcs,Active
+P019,2,A1,CRCW1206100KFKEA,Vishay,HV divider resistor,Resistor,"100 kOhm, 1 %, 1206",R19-R22,4,pcs,Active
+P020,2,A1,0505015.MXP,Littelfuse,HV input fuse,Fuse,"15 A, 500 VDC, 505 series",F1,1,pcs,Active
+P021,2,A1,NCP18XH103F03RB,Murata,NTC thermistor (heatsink),Sensor,"10 kOhm, B=3380, 0603",NTC1-NTC2,2,pcs,Active
+P022,2,A1,BLM18KG601SN1D,Murata,Ferrite bead,Inductor,"600 Ohm @100 MHz, 0603",FB1-FB4,4,pcs,Active
+P023,2,A1,PCB-PWR-01-R2,Local PCB vendor,Bare PCB power stage,PCB,"4-layer, 2 oz Cu, FR4 Tg170, 160x120 mm",,1,pcs,Active
+P024,2,A2,STM32G474RET6,STMicroelectronics,MCU Arm Cortex-M4 with HRTIM,MCU,"170 MHz, 512 KB flash, LQFP-64",U5,1,pcs,Active
+P025,2,A2,ISO7721QDRQ1,Texas Instruments,Digital isolator 2-channel,Isolator,"5 kVrms, SOIC-8, AEC-Q100",U6,1,pcs,Active
+P026,2,A2,AMC1311QDWVRQ1,Texas Instruments,Isolated amplifier HV voltage sense,Isolator,"2 V input, reinforced, SOIC-8, AEC-Q100",U7,1,pcs,Active
+P027,2,A2,INA240A1QPWRQ1,Texas Instruments,Current sense amplifier,Analog IC,"-4 V to 80 V CM, gain 20, TSSOP-8",U8,1,pcs,Active
+P028,2,A2,TCAN1042HGVDRQ1,Texas Instruments,CAN FD transceiver,Interface IC,"5 Mbps, SOIC-8, AEC-Q100",U10,1,pcs,Active
+P029,2,A2,TPS7B6950QDBVRQ1,Texas Instruments,LDO regulator 5 V,Power IC,"150 mA, 40 V input, SOT-23-5",U11,1,pcs,Active
+P030,2,A2,TPS62130AQRGTRQ1,Texas Instruments,Buck converter 3.3 V,Power IC,"3 A, 17 V input, VQFN-16",U12,1,pcs,Active
+P031,2,A2,UCC28740QDRQ1,Texas Instruments,Flyback controller (auxiliary supply),Power IC,"Opto-feedback CV/CC, SOIC-7",U13,1,pcs,Active
+P032,2,A2,TL431AQDBZR,Texas Instruments,Adjustable shunt reference,Analog IC,"2.495 V, 1 %, SOT-23",U14,1,pcs,Active
+P033,2,A2,TCMT1107,Vishay,Optocoupler (aux feedback),Isolator,"CTR 80-160 %, SOP-4",U15,1,pcs,LTB
+P034,2,A2,24LC256-I/SN,Microchip,EEPROM calibration storage,Memory,"256 Kbit I2C, SOIC-8",U16,1,pcs,Active
+P035,2,A2,ABM8-8.000MHZ-B2-T,Abracon,Crystal 8 MHz,Crystal,"8 MHz, 18 pF, 3.2x2.5 mm",Y1,1,pcs,Active
+P036,2,A2,XAL4030-222MEC,Coilcraft,Power inductor (3.3 V buck),Inductor,"2.2 uH, 5.3 A, 4x4 mm",L5,1,pcs,Active
+P037,2,A2,"PMEG6010CEH,115",Nexperia,Schottky diode,Diode,"60 V, 1 A, SOD-123F",D11,1,pcs,Active
+P038,2,A2,LTST-C191KGKT,Lite-On,Status LED green,LED,"0603, 2.1 V",D12-D13,2,pcs,Active
+P040,2,A2,BZX84C15LT1G,onsemi,Zener diode,Diode,"15 V, 250 mW, SOT-23",D15-D16,2,pcs,Active
+P041,2,A2,RC0603FR-071KL,Yageo,Resistor,Resistor,"1 kOhm, 1 %, 0603",R23-R32,10,pcs,Active
+P042,2,A2,RC0603FR-074K7L,Yageo,Pull-up resistor,Resistor,"4.7 kOhm, 1 %, 0603",R33-R38,6,pcs,Active
+P043,2,A2,RC0603FR-07120RL,Yageo,CAN termination resistor,Resistor,"120 Ohm, 1 %, 0603",R39,1,pcs,Active
+P044,2,A2,RC0603FR-0749K9L,Yageo,Feedback divider resistor,Resistor,"49.9 kOhm, 1 %, 0603",R40-R43,4,pcs,Active
+P045,2,A2,RC0603FR-0722RL,Yageo,Series resistor,Resistor,"22 Ohm, 1 %, 0603",R44-R47,4,pcs,Active
+P046,2,A2,RC0603JR-070RL,Yageo,Zero-ohm jumper,Resistor,"0 Ohm, 0603",R48-R51,4,pcs,Active
+P047,2,A2,GRM188R71C105KA12D,Murata,MLCC decoupling,Capacitor,"1 uF, 16 V, X7R, 0603",C41-C50,10,pcs,Active
+P048,2,A2,GRM1885C1H220JA01D,Murata,MLCC crystal load,Capacitor,"22 pF, 50 V, C0G, 0603",C51-C52,2,pcs,Active
+P049,2,A2,GRM188R71H103KA01D,Murata,MLCC filter,Capacitor,"10 nF, 50 V, X7R, 0603",C53-C58,6,pcs,Active
+P050,2,A2,GRM21BR71A475KA73L,Murata,MLCC bulk,Capacitor,"4.7 uF, 10 V, X7R, 0805",C59-C62,4,pcs,Active
+P051,2,A2,0430450600,Molex,Signal connector Micro-Fit 3.0,Connector,"6-pos, 3.0 mm, dual row, header",J3,1,pcs,Active
+P052,2,A2,0430450400,Molex,CAN connector Micro-Fit 3.0,Connector,"4-pos, 3.0 mm, dual row, header",J4,1,pcs,Active
+P053,2,A2,FTSH-105-01-F-DV-K,Samtec,SWD programming header,Connector,"10-pos, 1.27 mm, keyed",J5,1,pcs,Active
+P054,2,A2,PCB-CTL-01-R2,Local PCB vendor,Bare PCB control board,PCB,"4-layer, 1 oz Cu, FR4, 100x80 mm",,1,pcs,Active
+P055,2,A3,XFMR-PSFB-2K5-R1,Magnetics vendor (custom),Main power transformer,Magnetics,"2.5 kW, 100 kHz, 16:1, reinforced insulation",T1,1,pcs,Active
+P056,2,A3,IND-RES-8UH-R1,Magnetics vendor (custom),Resonant (leakage) inductor,Magnetics,"8 uH, 12 A",L2,1,pcs,Active
+P057,2,A3,IND-OUT-1U5H-R1,Magnetics vendor (custom),Output filter inductor,Magnetics,"1.5 uH, 200 A",L3,1,pcs,Active
+P058,2,A3,744272102,Wurth Elektronik,Common-mode choke (input EMI),Inductor,"1 mH, 10 A",L4,1,pcs,Active
+P059,2,A3,750343725,Wurth Elektronik,Auxiliary flyback transformer,Magnetics,"12 W, EP13",T2,1,pcs,Active
+P060,2,A3,750313769,Wurth Elektronik,Gate drive transformer,Magnetics,"1:1:1, 1.5 kV",T3,1,pcs,Active
+P061,2,A4,CBL-HV-6MM2-OR,Harness vendor,"HV cable 6 mm2 orange, shielded",Harness,"1000 V, 150 C, per metre",,1.2,m,Active
+P062,2,A4,CBL-LV-25MM2-BK,Harness vendor,LV output cable 25 mm2 black,Harness,"60 V, 125 C, per metre",,0.8,m,Active
+P063,2,A4,0430300001,Molex,Micro-Fit crimp terminal,Connector,"20-24 AWG, tin",,10,pcs,Active
+P064,2,A4,HVC-2P-800V-01,HV connector vendor,"HV input connector 2-pole, HVIL",Connector,"800 V, 40 A, IP67, HVIL",J1,1,pcs,Active
+P065,2,A4,LUG-M8-25MM2,Harness vendor,Copper ring lug M8 25 mm2,Harness,tinned copper,,2,pcs,Active
+P066,2,A5,HSG-DC-ADC12-R1,Casting vendor (custom),Die-cast aluminium housing with cold plate,Mechanical,"ADC12, 2.1 kg, liquid-cooled",,1,pcs,Active
+P067,2,A5,CVR-SM-AL5052-R1,Sheet-metal vendor (custom),Sheet-metal cover,Mechanical,"AL5052, 1.5 mm, powder coated",,1,pcs,Active
+P068,2,A5,GP3000S30-0.020,Henkel Bergquist,Thermal gap pad,Mechanical,"3 W/mK, 0.5 mm, cut to size",,2,pcs,Active
+P069,2,A5,GSK-HSG-R1,Gasket vendor (custom),Housing gasket,Mechanical,"EPDM, IP67",,1,pcs,Active
+P070,2,A5,ISO7380-M4X10-A2,Fastener vendor,"Screw M4x10 button head, stainless",Mechanical,"ISO 7380, A2",,12,pcs,Active
+P071,2,A5,PMF100318,Gore,Pressure-equalising vent,Mechanical,"IP68, M12 screw-in",,1,pcs,Active
+P099,2,A2,ACS724LLCTR-30AB-T,Allegro,Hall current sensor (removed in rev B),Sensor,"+/-30 A, 5 V, SOIC-8",U9,1,pcs,Active
